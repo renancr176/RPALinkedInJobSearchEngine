@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "RPALinkedInJobSearchEngine": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
